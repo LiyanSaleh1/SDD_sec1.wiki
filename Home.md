@@ -28,7 +28,8 @@ this is my text
 |text1|tex2|text3|
 
 Welcome to the SDD_sec1 wiki!
-<div align="left>
+<div align="left">
 <a href="https://www.youtube.com/watch?v=qPm66H4YJdk/0.jpg" style="width:100%;">
+<img src="https://img.youtube.com/vi/qPm66H4YJdk/0.jpg" style="width:100%;">
 </a>
 </div>
